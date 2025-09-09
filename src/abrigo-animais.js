@@ -60,7 +60,7 @@ class AbrigoAnimais {
     //RESTANTE DO CÓDIGO
     const adotados = { 1: 0, 2: 0 };  //pessoa 1 e pessoa 2
     const resultado = [];
-    const gatosP1 = new Set(); // Só para gatos
+    const gatosP1 = new Set(); // só para gatos
     const gatosP2 = new Set();
 
     for (const nome of ordem) {
